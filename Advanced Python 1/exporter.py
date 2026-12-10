@@ -1,0 +1,1 @@
+print(f"__name__ of the exporter that is in the same folder as the importing file is : {__name__}")
